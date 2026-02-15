@@ -12,8 +12,9 @@ export const metadata: Metadata = {
   description: "A high-performance personal portfolio built with Next.js, Tailwind CSS, and Framer Motion.",
 };
 
-import Navbar from "@/components/Navbar";
+import Sidebar from "@/components/Navbar"; // Note: It's actually Navbar, but let's stick to imports
 import GSAPCursor from "@/components/GSAPCursor";
+import SparkleTrail from "@/components/SparkleTrail";
 
 export default function RootLayout({
   children,
@@ -24,6 +25,7 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <body className={`${outfit.variable} font-sans antialiased selection:bg-accent selection:text-white cursor-none`}>
         <GSAPCursor />
+        <SparkleTrail />
         {children}
       </body>
     </html>
