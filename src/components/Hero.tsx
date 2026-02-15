@@ -24,8 +24,8 @@ export default function Hero() {
                 </motion.div>
 
                 <h1 className="text-6xl md:text-8xl font-black tracking-tighter leading-[0.9] text-white">
-                    Building the <br />
-                    <span className="text-gradient">future</span> of the web.
+                    I'm Barkavi, <br />
+                    <span className="text-gradient">A Website Developer</span>
                 </h1>
 
                 <p className="text-lg md:text-xl text-muted-foreground/80 max-w-2xl mx-auto leading-relaxed font-medium">
